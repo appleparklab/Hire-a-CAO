@@ -18,7 +18,7 @@ Early-stage startups and AI/infrastructure teams face complex back-office, compl
 | Skill | Role | What It Does |
 | --- | --- | --- |
 | **`virtual-cao`** | Orchestrator | Coordinates all back-office domains end-to-end with compact, legally sound specifications and verification loops. |
-| **`hr-skill`** | HR & Recruiting | Hiring workflows, technical interviews, onboarding/offboarding, grading & evaluation, remote work, and work rules for IT/AI/DC teams. |
+| **`hr-skill`** | HR & Recruiting | Full-company hiring & L1–L5 leveling rubrics (Tech/SRE/AI, PdM/EM/TPM, Marketing/Sales/BizDev/CS, Finance/CFO/Accounting PM, Legal/HR, Advisors), scorecards, grading, and work rules. |
 | **`legal-contract-skill`** | Legal & Compliance | NDA, contractor agreements, SaaS/AI terms, IP/OSS attribution, export control (FEFTA deemed export), and corporate governance / stock options. |
 | **`finance-procurement-skill`** | Finance & Procurement | Approval workflows (Ringi), expense & invoice compliance, GPU/DC hardware procurement, fixed-asset thresholds, and contract ledgers. |
 | **`security-isms-skill`** | Security & ISMS | Customer security questionnaire drafts, lightweight ISMS / SOC 2 gap assessments, no-training data guarantees, and generative AI usage policies. |
@@ -51,7 +51,7 @@ Copy the folders under `skills/` into your agent's skills directory (e.g., `~/.a
 | スキル名 | 担当領域 | できること |
 | --- | --- | --- |
 | **`virtual-cao`** | 統括オーケストレーター | バックオフィス全領域を横断し、コンパクトかつ法務的に堅牢な仕様・検証ループで一気通貫実行。 |
-| **`hr-skill`** | 人事・採用・労務 | 採用・面接設計、技術職評価、入退社、等級・評価・報酬、在宅勤務、就業規則など IT/DC/AI 基盤向けの人事設計。 |
+| **`hr-skill`** | 人事・全職種採用・労務 | 全職種（テック/PM、マーケ/営業/BizDev/CS、財務/CFO/経理/経理財務PM、法務/総務/人事、顧問・アドバイザー）の採用要件定義、L1〜L5レベル見極め・スコアカード、等級・評価・報酬・就業規則設計。 |
 | **`legal-contract-skill`** | 企業法務・経済安保 | NDA、業務委託（フリーランス保護法対応）、SaaS/AI 利用規約、知財/OSS 帰属、外為法みなし輸出、会社法機関・SO のリスク検出と修正案作成。 |
 | **`finance-procurement-skill`** | 総務・経理・購買 | 稟議決裁フロー、出張・立替精算（インボイス/電帳法）、GPU/DC ハードウェア購買・固定資産管理、契約台帳・SO 税制要件の整理。 |
 | **`security-isms-skill`** | セキュリティ・ISMS | 顧客セキュリティチェックシート回答ドラフト、軽量 ISMS/SOC2 ギャップ診断、顧客データ非学習保証・外部生成 AI 利用ルールの設計。 |
