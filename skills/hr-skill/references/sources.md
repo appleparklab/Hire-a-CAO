@@ -7,7 +7,7 @@
 | データセンター | Uptime Institute, Management & Operations Criteria, staffing/training/maintenance/operating conditions: https://connect.uptimeinstitute.com/professional-services/management-operations/mando-criteria | 現地運用の質問・実務課題の参考 | Direct Answer |
 | データセンター | Uptime Institute, Data center staffing, facility operations staff: https://journal.uptimeinstitute.com/data-center-staffing/ | 運用職の担当範囲を考える参考 | Supporting Context |
 | IT職種 | IPA, ITスキル標準: https://www.ipa.go.jp/jinzai/skill-standard/plus-it-ui/itss/ | 技術職の能力項目整理 | Direct Answer |
-| デジタル人材 | IPA, デジタルスキル標準: https://www.ipa.go.jp/jinzai/skill-standard/dss/about.html | AI・データ職の役割整理 | Supporting Context |
+| デジタル人材・PM | IPA, デジタルスキル標準（DSS-P）: https://www.ipa.go.jp/jinzai/skill-standard/dss/about.html | ビジネスアーキテクト（PM/BizOps）・AI/データ・開発・セキュリティ職の役割整理 | Supporting Context |
 | 人事制度 | 厚生労働省、モデル就業規則: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/zigyonushi/model/index.html | 規程案の検討 | Direct Answer |
 | 在宅勤務 | 厚生労働省、テレワークガイドライン: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shigoto/guideline.html | 在宅制度の検討 | Direct Answer |
 | 業務委託 | 厚生労働省、フリーランス法の就業環境整備: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/bunya/freelance_00006.html | 委託募集・運用の確認 | Direct Answer |
