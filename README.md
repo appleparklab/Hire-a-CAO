@@ -17,12 +17,12 @@ Early-stage startups and AI/infrastructure teams face complex back-office, compl
 
 | Skill | Role | What It Does |
 | --- | --- | --- |
-| **`virtual-cao`** | Orchestrator | Coordinates all back-office domains end-to-end with compact, legally sound specifications and verification loops. |
-| **`hr-skill`** | HR & Recruiting | Full-company hiring & L1–L5 leveling rubrics (Tech/SRE/AI, PdM/EM/TPM, Marketing/Sales/BizDev/CS, Finance/CFO/Accounting PM, Legal/HR, Advisors), scorecards, grading, and work rules. |
-| **`legal-contract-skill`** | Legal & Compliance | NDA, contractor agreements, SaaS/AI terms, IP/OSS attribution, export control (FEFTA deemed export), and corporate governance / stock options. |
-| **`finance-procurement-skill`** | Finance & Procurement | Approval workflows (Ringi), expense & invoice compliance, GPU/DC hardware procurement, fixed-asset thresholds, and contract ledgers. |
-| **`security-isms-skill`** | Security & ISMS | Customer security questionnaire drafts, lightweight ISMS / SOC 2 gap assessments, no-training data guarantees, and generative AI usage policies. |
-| **`incident-ops-skill`** | Incident & Access Ops | Night/holiday incident customer reporting, postmortems, late-night labor care, and onboarding/offboarding access lifecycle (PC, GPU, DC badge, VPN). |
+| **`virtual-cao`** | Orchestrator | Coordinates all back-office domains end-to-end with compact, legally sound specifications and a 5-bar cross-domain harness verification gate (TP/substance, legal/export, hiring compliance, security/cross-border data, incident/lifecycle). |
+| **`hr-skill`** | HR & Recruiting | Full-company hiring & L1–L5 leveling rubrics (Tech/SRE/AI, PdM/EM/TPM, Marketing/Sales/BizDev/CS, Finance/CFO/Accounting PM, Legal/HR, Advisors), hiring/labor/cross-border compliance bars, scorecards, grading, and work rules. |
+| **`legal-contract-skill`** | Legal & Compliance | NDA, contractor agreements (Freelance Act), SaaS/AI/DC terms, contract-vs-delivery substance checks, export control (FEFTA deemed export / EAR entry), IP/OSS, and corporate governance / SO. |
+| **`finance-procurement-skill`** | Finance, Tax & TP | Transfer Pricing (FAR/DEMPE/ALP/benefit test), cross-border IT/cloud/DC/trade tax (PE, WHT, reverse-charge VAT, customs), approval workflows, invoice/e-bookkeeping, GPU/DC fixed assets, and SO tax checks. |
+| **`security-isms-skill`** | Security & ISMS | Customer security questionnaire drafts (zero false-claim bar), lightweight ISMS / SOC 2 gap checks, AI no-training guarantees, and cross-border data transfer (APPI Art. 28) / subprocessor governance. |
+| **`incident-ops-skill`** | Incident & Access Ops | Night/holiday incident customer reporting, statutory breach notification gates, postmortems, late-night labor care, and onboarding/offboarding immediate access revocation (PC, GPU, DC badge, VPN). |
 
 ### Quick Start
 
@@ -50,12 +50,12 @@ Copy the folders under `skills/` into your agent's skills directory (e.g., `~/.a
 
 | スキル名 | 担当領域 | できること |
 | --- | --- | --- |
-| **`virtual-cao`** | 統括オーケストレーター | バックオフィス全領域を横断し、コンパクトかつ法務的に堅牢な仕様・検証ループで一気通貫実行。 |
-| **`hr-skill`** | 人事・全職種採用・労務 | 全職種（テック/PM、マーケ/営業/BizDev/CS、財務/CFO/経理/経理財務PM、法務/総務/人事、顧問・アドバイザー）の採用要件定義、L1〜L5レベル見極め・スコアカード、等級・評価・報酬・就業規則設計。 |
-| **`legal-contract-skill`** | 企業法務・経済安保 | NDA、業務委託（フリーランス保護法対応）、SaaS/AI 利用規約、知財/OSS 帰属、外為法みなし輸出、会社法機関・SO のリスク検出と修正案作成。 |
-| **`finance-procurement-skill`** | 総務・経理・購買 | 稟議決裁フロー、出張・立替精算（インボイス/電帳法）、GPU/DC ハードウェア購買・固定資産管理、契約台帳・SO 税制要件の整理。 |
-| **`security-isms-skill`** | セキュリティ・ISMS | 顧客セキュリティチェックシート回答ドラフト、軽量 ISMS/SOC2 ギャップ診断、顧客データ非学習保証・外部生成 AI 利用ルールの設計。 |
-| **`incident-ops-skill`** | 障害対応・権限管理 | 夜間/休日障害の顧客一次報告・ポストモーテム・深夜労務ケア、入退社時の PC/GPU/DC 入館証/VPN 権限の付与・剥奪手順の設計。 |
+| **`virtual-cao`** | 統括オーケストレーター | バックオフィス全領域を横断し、5大横断ハードバー（移転価格・法務実態・労務・越境データ・障害/権限）を組み込んだハーネス検証ループで一気通貫実行。 |
+| **`hr-skill`** | 人事・全職種採用・労務 | 全職種（テック/PM、マーケ/営業/BizDev/CS、財務/CFO/経理/経理財務PM、法務/総務/人事、顧問・アドバイザー）の採用要件・L1〜L5レベル見極め、採用/労務/海外雇用コンプライアンスバー、等級・就業規則設計。 |
+| **`legal-contract-skill`** | 企業法務・経済安保 | NDA、業務委託（フリーランス保護法）、SaaS/AI/DC利用規約、契約×デリバリー実態/TP整合チェック、外為法みなし輸出、知財/OSS、会社法機関・SOの検証。 |
+| **`finance-procurement-skill`** | 税務・移転価格・購買 | 移転価格税制（FAR/DEMPE/ALP/便益性）、クロスボーダーIT/クラウド/DC/貿易税務（PE・源泉税・消費税・関税）、稟議、インボイス/電帳法、GPU/DC固定資産、SO税制チェック。 |
+| **`security-isms-skill`** | セキュリティ・越境データ | 顧客セキュリティ審査回答（虚偽回答ゼロバー）、軽量ISMS/SOC2診断、AI非学習保証、越境データ移転（個情法28条）・再委託先管理。 |
+| **`incident-ops-skill`** | 障害対応・権限管理 | 夜間/休日障害の顧客一次報告・個人情報漏えい法定報告ゲート・ポストモーテム・深夜労務ケア、入退社/契約終了時の即時権限剥奪・資産回収チェック。 |
 
 ### 使い方
 
