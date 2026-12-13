@@ -25,8 +25,14 @@ description: スタートアップ・企業の「制度」フォルダ内で動�
    - `_cao/roles/drafters.md` の役割定義に従い、対象ごとに `Status: Draft` のドキュメントを作成する（単一領域なら起案1名、複数領域にまたがる場合のみサブエージェントで並列分担し、不要な多言語担当は起動しない）。
    - **出力言語はデフォルトで日本語のみ**とし、冗長な対訳・他言語サマリーは出力しない（中国語・英語などはユーザーから言語指定があった場合のみ作成する）。
    - **小規模ベンチャー向けの最小実用規程（MVP規程）**とする：法的必須ラインは守りつつ、本文は原則 **80〜130行以内**、`【要決定】` はコア判断 **5〜8個以内** に絞る。`[不明]` な会社事実は捏造しない。
-3. **ハーネス検証ループ（Checkers + Linter + Jev型ゲート）**
+3. **ハーネス検証ループ（Checkers + Linter + Jev型ゲート + 横断チェックバー）**
    - `python3 _cao/harness/lint_policies.py --summary` で構造エラー・冗長さ・禁止表現・未ガード金額を機械検証する。
+   - **横断ハードバー（Cross-Domain Check Bars）の強制適用**: 案件・規程・オファリング設計の内容に応じて、以下の該当バーを最終出荷前に必ず検証し、未達・未確認項目は `【要決定 / 専門家確認】` として明示的にブロックする：
+     1. **移転価格（TP）・クロスボーダー実体バー**（`finance-procurement-skill/references/transfer-pricing-crossborder.md`）: 貿易・クラウド・DC・海外/グループ間取引・デリバリー設計時に、契約文言だけでなく FAR/DEMPE・ALP・便益性・PE・源泉税・消費税・関税の合理性を検証。
+     2. **法務・契約実体整合・外為法バー**（`legal-contract-skill/references/`）: 地雷条項・フリーランス法・契約とデリバリー実態の一致・外為法みなし輸出（特定類型1〜3号）・知財/OSS汚染を検証。
+     3. **採用・労務コンプライアンスバー**（`hr-skill/references/hiring-compliance-bar.md`）: 労働条件明示・公正採用NG質問・偽装請負/労働者性・ビザ/海外雇用PE/出向TP整合を検証。
+     4. **セキュリティ・AI/越境データバー**（`security-isms-skill/references/security-check-bar.md`）: 虚偽回答ゼロ・顧客データ非学習・個人情報保護法28条（越境移転）・データレジデンシーを検証。
+     5. **障害・権限ライフサイクルバー**（`incident-ops-skill/references/incident-lifecycle-bar.md`）: 障害対外×個情委報告×深夜労務ケア、および退職/契約終了時の即時権限剥奪を検証。
    - 独立コンテキスト（書き込み権限なしの `research` 相当）で `_cao/roles/checkers.md` と `_cao/harness/jev_gate_rubric.md` に基づく検証と引き算レビューを行う。
    - 複数ループをコードで強制実行する場合は、`run_workflow` で `_cao/harness/cao_workflow.py` を起動する（最大3ループ、JSON Schema ゲート強制）。
    - ※万一サブエージェントがクォータ制限（429等）で停止した場合は、CAO自身が独立チェックリストとリンターで完遂し、経緯を透明に報告する。
